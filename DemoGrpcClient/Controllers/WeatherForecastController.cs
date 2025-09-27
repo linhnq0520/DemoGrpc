@@ -46,7 +46,7 @@ namespace DemoGrpcClient.Controllers
             {
                 Name = name
             };
-            HelloResponse repsone = await mediator.QueryAsync<HelloCommand, HelloResponse>(command);
+            HelloResponse repsone = await mediator.SendAsync<HelloCommand, HelloResponse>(command);
 
             return Ok(repsone.Message);
         }

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Workspace\\work\\DemoGrpcServer\\DemoGrpcServer\\DemoGrpcServer.csproj": {}
+    "D:\\Workspace\\work\\DemoGrpc\\DemoGrpcServer\\DemoGrpcServer\\DemoGrpcServer.csproj": {}
   },
   "projects": {
-    "D:\\Workspace\\work\\DemoGrpcServer\\DemoGrpcServer\\DemoGrpcServer.csproj": {
+    "D:\\Workspace\\work\\DemoGrpc\\DemoGrpcServer\\DemoGrpcServer\\DemoGrpcServer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Workspace\\work\\DemoGrpcServer\\DemoGrpcServer\\DemoGrpcServer.csproj",
+        "projectUniqueName": "D:\\Workspace\\work\\DemoGrpc\\DemoGrpcServer\\DemoGrpcServer\\DemoGrpcServer.csproj",
         "projectName": "DemoGrpcServer",
-        "projectPath": "D:\\Workspace\\work\\DemoGrpcServer\\DemoGrpcServer\\DemoGrpcServer.csproj",
+        "projectPath": "D:\\Workspace\\work\\DemoGrpc\\DemoGrpcServer\\DemoGrpcServer\\DemoGrpcServer.csproj",
         "packagesPath": "C:\\Users\\quocl\\.nuget\\packages\\",
-        "outputPath": "D:\\Workspace\\work\\DemoGrpcServer\\DemoGrpcServer\\obj\\",
+        "outputPath": "D:\\Workspace\\work\\DemoGrpc\\DemoGrpcServer\\DemoGrpcServer\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

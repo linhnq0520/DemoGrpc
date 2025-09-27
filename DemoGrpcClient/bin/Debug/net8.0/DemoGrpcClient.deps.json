@@ -9,7 +9,7 @@
       "DemoGrpcClient/1.0.0": {
         "dependencies": {
           "Grpc.AspNetCore": "2.71.0",
-          "LinKit.Grpc": "1.0.3",
+          "LinKit.Grpc": "1.0.4",
           "Swashbuckle.AspNetCore": "6.6.2"
         },
         "runtime": {
@@ -148,7 +148,7 @@
           }
         }
       },
-      "LinKit.Grpc/1.0.3": {
+      "LinKit.Grpc/1.0.4": {
         "dependencies": {
           "Grpc.AspNetCore": "2.71.0",
           "Grpc.Core": "2.46.6",
@@ -157,8 +157,8 @@
         },
         "runtime": {
           "lib/net8.0/LinKit.Grpc.dll": {
-            "assemblyVersion": "1.0.3.0",
-            "fileVersion": "1.0.3.0"
+            "assemblyVersion": "1.0.4.0",
+            "fileVersion": "1.0.4.0"
           }
         }
       },
@@ -337,12 +337,12 @@
       "path": "linkit.core/1.1.0",
       "hashPath": "linkit.core.1.1.0.nupkg.sha512"
     },
-    "LinKit.Grpc/1.0.3": {
+    "LinKit.Grpc/1.0.4": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-xRXD9RmcueatcMmfCWHNg4qR9NFgRlnS0sp9gjMdvwsv2MoNPVeHBB3rNGSQuUmeZ8Z/6y1EPolDJoU/KuGncw==",
-      "path": "linkit.grpc/1.0.3",
-      "hashPath": "linkit.grpc.1.0.3.nupkg.sha512"
+      "sha512": "sha512-Yo1dqJC/Ton34viiE0S482wWeOKQNVMJGRgcOSVr0nm8bRJmmAhS5vTlbjQx3mEJzD05iA9gwEICmelTOhrGJA==",
+      "path": "linkit.grpc/1.0.4",
+      "hashPath": "linkit.grpc.1.0.4.nupkg.sha512"
     },
     "Microsoft.Extensions.ApiDescription.Server/6.0.5": {
       "type": "package",
